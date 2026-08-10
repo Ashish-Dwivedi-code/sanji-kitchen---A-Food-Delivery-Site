@@ -36,11 +36,3 @@ Here’s how the site looks across different devices:
 2. **Choose Your Menu**: Dive into a wide variety of flavorful dishes.
 3. **Wait for Delivery**: Your food, delivered by anime characters straight to your door!
 
-## 📬 **Contact Me**
-
-Got feedback or questions? Feel free to reach out!  
-Visit my portfolio: [Gopi Chakradhar Portfolio](https://mgopiportfolios.netlify.app/)
-
----
-
-<sub><sup>✨ Built with passion and creativity by [Gopi Chakradhar](https://github.com/Gopi1603) ✨</sup></sub>
